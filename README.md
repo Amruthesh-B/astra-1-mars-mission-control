@@ -9,6 +9,7 @@ Strict Technology Constraint Adherence:
 
 ---
 
+ 
 ## System Architecture
 
 ```
